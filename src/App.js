@@ -32,7 +32,7 @@ function App() {
         <AppBar position="static" elevation={1}>
           <Toolbar>
             <Typography variant="h6" component="div" sx={{ flexGrow: 1, fontWeight: 'bold' }}>
-              CampusHub
+              EMail Notification Center
             </Typography>
             <Button color="inherit" component={Link} to="/">All Notifications</Button>
             <Button color="primary" variant="contained" component={Link} to="/priority" sx={{ ml: 2 }}>
